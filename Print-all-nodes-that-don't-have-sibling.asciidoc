@@ -1,0 +1,16 @@
+      void printSibling(Node node)
+	{
+		if(node == null){
+		    return;
+		}
+	    List<Integer> ans = new ArrayList<>();
+	    if(node.left == null && node.right != null){
+		 ans.add(node.right.data);
+	    }else if( node.right == null && node.left != null){
+	         ans.add(node.left.data);
+	    }
+	    printSibling(node.left);
+	    printSibling(node.right);
+		    
+            print(ans);	
+	}
