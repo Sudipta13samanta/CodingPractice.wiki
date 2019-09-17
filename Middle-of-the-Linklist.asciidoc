@@ -1,0 +1,10 @@
+  Slow= node;
+  Fast= node;
+  
+   If(node!= null){
+      While(slow!= null && fast.next != null)
+      {               
+           Slow = slow.next;               
+           Fast = fast.next.next;
+      }
+   } 
