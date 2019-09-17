@@ -1,0 +1,9 @@
+ int minimumDepth(Node root, int level) 
+  {                   
+    if (root == null)             
+      return level;         
+
+     level++;           
+
+    return Math.min(minimumDepth(root.left, level), minimumDepth(root.right, level));     
+  }
